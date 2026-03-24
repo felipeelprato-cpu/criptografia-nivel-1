@@ -1,0 +1,5 @@
+logs/
+arquivos/
+*.key
+*.enc
+__pycache__/
